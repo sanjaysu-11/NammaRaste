@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma-Raste</string>
+    <string name="app_tagline">One-Click Infrastructure Reporter</string>
+
+    <!-- Navigation -->
+    <string name="nav_report">Report</string>
+    <string name="nav_tracker">Track</string>
+    <string name="nav_history">History</string>
+
+    <!-- Report Screen -->
+    <string name="label_capture_photo">Tap to Capture</string>
+    <string name="label_issue_type">Issue Type</string>
+    <string name="label_severity">Severity</string>
+    <string name="label_location">GPS Location</string>
+    <string name="btn_submit_report">Submit Report</string>
+    <string name="btn_new_report">+ Report Another Issue</string>
+    <string name="photo_captured">Photo captured ✓</string>
+    <string name="no_photo">No photo captured yet</string>
+    <string name="fetching_location">Fetching GPS location…</string>
+
+    <!-- Issue Types -->
+    <string name="type_pothole">Pothole</string>
+    <string name="type_broken_light">Broken Light</string>
+    <string name="type_blocked_drain">Blocked Drain</string>
+    <string name="type_damaged_sign">Damaged Sign</string>
+
+    <!-- Severity -->
+    <string name="sev_low">Low</string>
+    <string name="sev_medium">Medium</string>
+    <string name="sev_high">High</string>
+
+    <!-- Success Screen -->
+    <string name="report_submitted">Report Submitted!</string>
+    <string name="your_ticket_id">Your Ticket ID</string>
+
+    <!-- Tracker Screen -->
+    <string name="label_ticket_id">Enter Ticket ID</string>
+    <string name="hint_ticket_id">e.g. NR-482710</string>
+    <string name="btn_track">Track</string>
+
+    <!-- History Screen -->
+    <string name="no_reports_yet">No reports yet.\nSubmit your first issue!</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome to\nNamma-Raste</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="tv_skip_login">Continue as Guest</string>
+
+    <!-- Errors -->
+    <string name="error_no_photo">Please capture a photo first</string>
+    <string name="error_no_location">Location not available yet</string>
+    <string name="error_invalid_ticket">Invalid format. Use NR-XXXXXX</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/reportFragment">
+
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="com.nammaraste.reporter.ui.report.ReportFragment"
+        android:label="Report" />
+
+    <fragment
+        android:id="@+id/trackerFragment"
+        android:name="com.nammaraste.reporter.ui.tracker.TrackerFragment"
+        android:label="Tracker" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.nammaraste.reporter.ui.history.HistoryFragment"
+        android:label="History" />
+
+</navigation>
